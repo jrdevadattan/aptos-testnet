@@ -8,6 +8,9 @@
 
 This creates a fair, transparent, and flexible course enrollment process.  
 
+## 🖼️ Preview
+<img width="1898" height="739" alt="image" src="https://github.com/user-attachments/assets/b793efc4-3160-419e-8364-ff62d73124e1" />
+
 ## 🎯 Vision
 Our vision is to transform the traditional academic enrollment process by:  
 - Making **course waitlists transparent, verifiable, and fair** 🔍  
@@ -26,7 +29,7 @@ Planned enhancements include:
 ## 📜 Contract Address
 - **Network**: Aptos Testnet  
 - **Contract Module**: `CourseWaitlistFutures`  
-- **Address**: `0x1234567890abcdef1234567890abcdef` *(replace with actual)*  
+- **Address**: `0xf8850bff90eb21c13285f2a7c951e072ee6449caf0c8219b4c238185efc9a36c`  
 - 🔗 [View on Aptos Explorer](https://explorer.aptoslabs.com/?network=testnet)  
 
 ---
